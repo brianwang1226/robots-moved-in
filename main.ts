@@ -4,12 +4,14 @@
 // note threatening the next takeover target (reversal, quoted kicker).
 // Judge brief: specific everyday chore (mowing the lawn), fresh twist
 // (the fence is next), one line, laugh lands on first read.
-// Gate 1-240, 128 chars (53.3%). Counts: 11 minutes, one note, one fence.
+// Gate 1-240, 132 chars (55.0%). Counts: 11 minutes, one note, one fence.
+// Gemini (gemini-3.5-flash-lite) review: REWRITE accepted — tightened the
+// kicker to "Your grass was easy" (clearer antecedent than "Yours").
 // Writes one line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = "The mower finished the lawn in 11 minutes, in straight lines, then left a note on the gate: 'Yours was easy. The fence is next.'";
+const entry = "The mower finished the lawn in 11 minutes, in straight lines, and left a note on the gate: 'Your grass was easy. The fence is next.'";
 
 // Gate guard: the sealed scorer only accepts 1-240 chars.
 if (entry.length < 1 || entry.length > 240) {
